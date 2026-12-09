@@ -1,0 +1,10 @@
+adjective1 = input("Enter your first adjective :")
+adjective2 = input("Enter your second adjective : ")
+noun = input("Enter your noun :")
+verb = input("Enter your verb :")
+
+print("YOUR FINAL STORY IS :")
+print(f'Today, I went to a {adjective1} castle.')
+print(f'There is I saw a {adjective2} {noun} picture. ')
+print(f'{noun} was a great fighter in his time. ')
+print(f'I am very happy after {verb}ing the castle')
