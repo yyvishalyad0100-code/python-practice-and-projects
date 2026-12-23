@@ -14,11 +14,11 @@ while age < 0 :
     age = int(input("Enter Your Age: ")) # when we take age possitive we are come outside the loop
 print(f'You are {age} Years old.')
 
-food = input("Enter food name (Q / Quite)")
+food = input("Enter Food name (Q / Quite)")
 
 while not food == "Q":
     print(f'You Like {food}')
-    food = input("Enter food name (Q / Quite)")
+    food = input("Enter Food name (Q / Quite)")
 print("bye")
 
 num = int(input("Enter a # between 1 - 10: "))
